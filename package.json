@@ -1,0 +1,41 @@
+{
+  "name": "nodejs-aws-ec2-devops-deployment",
+  "version": "1.0.0",
+  "description": "Production-ready Node.js deployment on AWS EC2 with full DevOps automation",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "NODE_ENV=development nodemon src/server.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/**/*.js",
+    "lint:fix": "eslint src/**/*.js --fix",
+    "security:audit": "npm audit --audit-level=moderate",
+    "security:snyk": "snyk test",
+    "docker:build": "docker build -t nodejs-devops-app .",
+    "docker:run": "docker run -p 3000:3000 nodejs-devops-app"
+  },
+  "keywords": ["nodejs", "aws", "ec2", "devops", "docker", "terraform", "cicd"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "helmet": "^7.1.0",
+    "cors": "^2.8.5",
+    "compression": "^1.7.4",
+    "morgan": "^1.10.0",
+    "prom-client": "^15.1.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3",
+    "eslint": "^8.56.0",
+    "snyk": "^1.1266.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
