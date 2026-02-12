@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log
+.env
+.git
+.gitignore
+README.md
+.github
+terraform
+scripts
+tests
+coverage
+*.md
+.vscode
+.idea
